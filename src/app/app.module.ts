@@ -79,6 +79,7 @@ import { ReleaseNotesComponent } from './components/release-notes/release-notes.
 import { NgxSortableModule } from 'ngx-sortable';
 import { FaqComponent } from './components/faq/faq.component';
 import { HowComponent } from './components/how/how.component';
+import { SpacesuiteModalComponent } from './components/spacesuite-modal/spacesuite-modal.component';
 
 
 @NgModule({
@@ -131,7 +132,8 @@ import { HowComponent } from './components/how/how.component';
     Eo4geoHeaderComponent,
     OrganizationComponent,
     FaqComponent,
-    HowComponent
+    HowComponent,
+    SpacesuiteModalComponent
   ],
   providers: [
     {
